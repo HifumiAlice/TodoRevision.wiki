@@ -197,9 +197,12 @@ Comment에서는 생성, 수정, 삭제를 합니다.
 
 </div>
 </details>
+
 + @MemberPrincipal은 API를 실행할 수 있는 권한 체크와 유저 정보를 반환하는 역할을 합니다.
-+ 유저 정보는 JWT에서 찾아서 MemberDetails에 담겨 반환됩니다.
-+ 만약 JWT가 없으면 MemberDetails의 id에 null이 반환됩니다.
+
++ 유저 정보는 JWT에서 찾아서 MemberDetails에 담겨 반환 됩니다.
+
++ 만약 JWT가 없으면 MemberDetails의 id에 null이 반환 됩니다.
 
 ------------------
 
@@ -369,4 +372,5 @@ Comment에서는 생성, 수정, 삭제를 합니다.
 
 </div>
 </details>
+
 + 자신의 댓글이 아니면 삭제가 불가능 합니다.
