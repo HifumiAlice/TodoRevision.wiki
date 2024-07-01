@@ -801,6 +801,19 @@ Todo에서는 생성, 수정, 삭제와 id로 단 건 조회, 전체조회 및 �
 </div>
 </details>
 
+<details>
+<summary> TodoUpdateRequest </summary>
+<div markdown="1">
+
+    data class TodoUpdateRequest(
+        val title: String,
+        val content: String
+    )
+
+</div>
+</details>
+
+
 + id로 Todo를 찾습니다. 만약 존재하지 않으면 에러를 반환합니다.
 + Todo가 존재할 경우 자신의 Todo이면 제목과 내용을 검사 후 문제 없으면 내용을 수정합니다.
 
